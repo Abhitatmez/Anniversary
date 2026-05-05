@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Two Years | Of Us</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;600&family=Permanent+Marker&family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+
+    <section id="gateway" class="fullscreen flex-center flex-col" style="position: relative;">
+        <h1 class="gateway-title" style="font-size: 2.5rem; text-align: center; max-width: 90%; margin-bottom: 1.5rem;">Happy 2nd year anniversary to my sweet potato</h1>
+        <p class="gateway-subtitle">Enter the hidden code from your gift</p>
+        <div class="input-wrapper" style="width: 80%; max-width: 400px;">
+            <input type="text" id="passcode" placeholder="Type or paste the secret here... (Press Enter)" autocomplete="off" style="font-size: 1.2rem; text-align: center;">
+            <div class="glow-line"></div>
+        </div>
+        <p id="error-msg" class="hidden">Nope, that's not it. Try again!</p>
+        <p style="position: absolute; bottom: 20px; font-size: 0.6rem; opacity: 0.4; font-style: italic; text-align: center;">*dayum u found it</p>
+    </section>
+
+    <main id="experience" class="hidden">
+
+        <!-- 1. How we met -->
+        <section id="prologue" class="chapter fullscreen flex-center flex-col">
+            <div class="content-wrapper text-center">
+                <h2 class="chapter-title tracking-in-expand">Where It All Started</h2>
+                <p class="typewriter-text">May 9th, 2024. The day our worlds collided.</p>
+                <div class="scroll-indicator">
+                    <p>Descend</p>
+                    <div class="line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Early conversations & 3. First memories -->
+        <section class="chapter chapter-horizontal" id="horizontal-scroll">
+            <div class="horizontal-container">
+                <div class="timeline-panel flex-center">
+                    <div class="text-block">
+                        <p class="fade-up">Early conversations.</p>
+                        <p class="fade-up delay-1">Words floating in the dark, finding their way to each other.</p>
+                    </div>
+                </div>
+                <div class="timeline-panel flex-center">
+                    <!-- Text Collage -->
+                    <div class="text-collage fade-up delay-1">
+                        <!-- The first chat screenshot -->
+                        <img src="images/first%20chat.jpg" alt="Our first chat" style="width: 260px; height: auto; max-height: 500px; object-fit: cover; border-radius: 10px; border: 2px solid #555; box-shadow: 0 10px 30px rgba(0,0,0,0.8); transform: rotate(-2deg); z-index: 10;">
+                    </div>
+                </div>
+                <div class="timeline-panel flex-center">
+                    <!-- First Cat Video -->
+                    <div class="video-card fade-up" style="display: flex; flex-direction: column; align-items: center; gap: 1rem; background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 15px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(5px);">
+                        <video src="videos/first%20cat%20vid.mp4" controls style="width: 250px; border-radius: 10px; border: 1px solid var(--accent); box-shadow: 0 10px 30px rgba(0,0,0,0.5);"></video>
+                        <div style="text-align: center;">
+                            <p style="font-family: var(--font-heading); font-size: 1.8rem; color: var(--accent); margin-bottom: 5px;">Us and Cars</p>
+                            <p style="font-family: var(--font-body); font-size: 0.8rem; color: #ccc; letter-spacing: 0.1em; opacity: 0.8;">First time together with Oreo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-panel flex-center">
+                    <!-- First Memories Polaroids -->
+                    <div class="polaroid-scatter">
+                        <div class="polaroid p1"><div class="photo-placeholder" style="background-image: url('images/beach.jpg'); background-size: cover; background-position: center; color: transparent;"></div><p class="polaroid-text">The First Beach</p></div>
+                        <div class="polaroid p2"><div class="photo-placeholder" style="background-image: url('images/first%20day%20train.png'); background-size: cover; background-position: center; color: transparent;"></div><p class="polaroid-text">The First Day</p></div>
+                        <div class="polaroid p3"><div class="photo-placeholder" style="background-image: url('images/first%20photo%20of%20pookie.jpg'); background-size: cover; background-position: center; color: transparent;"></div><p class="polaroid-text">First Photo of Pookie</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Trips -->
+        <section id="chapter-trips" class="chapter map-section flex-center flex-col">
+            <h2 class="chapter-title fade-up">Paths Traveled</h2>
+            <p class="fade-up delay-1 mb-2">Every coordinate we shared.</p>
+            <div class="interactive-map fade-up delay-2">
+                <!-- Map placeholder -->
+                <div class="map-grid"></div>
+                <div class="map-pin" style="top: 20%; left: 15%;" data-tooltip="sathvikam"></div>
+                <div class="map-pin" style="top: 45%; left: 25%;" data-tooltip="crave"></div>
+                <div class="map-pin" style="top: 70%; left: 15%;" data-tooltip="potat house"></div>
+                <div class="map-pin" style="top: 30%; left: 40%;" data-tooltip="abbys house"></div>
+                <div class="map-pin" style="top: 80%; left: 50%;" data-tooltip="our beach :D"></div>
+                <div class="map-pin" style="top: 15%; left: 60%;" data-tooltip="water tank"></div>
+                <div class="map-pin" style="top: 50%; left: 70%;" data-tooltip="kharghar (does it count?)"></div>
+                <div class="map-pin" style="top: 25%; left: 85%;" data-tooltip="marathahalli (does it count?)"></div>
+                <div class="map-pin" style="top: 65%; left: 85%;" data-tooltip="mupilivetti"></div>
+                <div class="map-pin" style="top: 85%; left: 30%;" data-tooltip="vellore"></div>
+                <div class="map-pin" style="top: 85%; left: 75%;" data-tooltip="trichy"></div>
+                <div class="map-pin" style="top: 40%; left: 90%;" data-tooltip="thoothukudi"></div>
+            </div>
+        </section>
+
+        <!-- 5. Funny moments & 8. Inside jokes (VHS Style) -->
+        <section id="chapter-funny" class="chapter vhs-section flex-center flex-col">
+            <div class="vhs-overlay"></div>
+            <div class="vhs-text top-left">PLAY</div>
+            <div class="vhs-text bottom-left">AM 12:04</div>
+            <div class="vhs-text bottom-right time-code">00:00:24</div>
+            
+            <h2 class="vhs-title">Outtakes</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item tilt-left" style="background-image: url('images/goofy1.jpg'); background-size: cover; background-position: center; color: transparent;"></div>
+                <div class="gallery-item tilt-right" style="background-image: url('images/goofy2.png'); background-size: cover; background-position: center; color: transparent;"></div>
+                <div class="gallery-item tilt-left" style="background-image: url('images/goofy3.jpg'); background-size: cover; background-position: center; color: transparent;"></div>
+            </div>
+        </section>
+
+        <!-- 6. Difficult phases -->
+        <section id="chapter-difficult" class="chapter fullscreen flex-center flex-col dark-motif">
+            <div class="parallax-bg hidden-memory"></div>
+            <div class="content-wrapper text-center z-index-10">
+                <h2 class="chapter-title fade-up">The Void</h2>
+                <div class="glass-box fade-up delay-1">
+                    <p>Not every cycle is easy.</p>
+                    <p>But light shines brightest in the dark spaces between us.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Important milestones -->
+        <section id="chapter-milestones" class="chapter fullscreen flex-center flex-col">
+            <h2 class="chapter-title fade-up" style="margin-bottom: 2rem;">First Anniversary</h2>
+            <div class="video-container fade-up" style="border-radius: 20px; overflow: hidden; border: 1px solid var(--accent); position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.5); max-width: 90vw; max-height: 80vh; display: flex; justify-content: center; align-items: center;">
+                <video src="videos/first anniversary.mp4" autoplay loop muted playsinline style="max-width: 100%; max-height: 80vh; display: block; object-fit: contain;"></video>
+            </div>
+        </section>
+
+        <!-- 9. The present / Countdown -->
+        <section id="chapter-present" class="chapter fullscreen flex-center flex-col">
+            <h2 class="chapter-title">The Present</h2>
+            <div class="countdown-container fade-up">
+                <div class="time-box">
+                    <span id="days">--</span>
+                    <label>Days</label>
+                </div>
+                <div class="time-box">
+                    <span id="hours">--</span>
+                    <label>Hours</label>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">--</span>
+                    <label>Minutes</label>
+                </div>
+            </div>
+            <p class="fade-up delay-1 mt-2">Until we loop again.</p>
+        </section>
+
+        <!-- 10. The future (Letter & Particles) -->
+        <section id="epilogue" class="chapter fullscreen flex-center flex-col">
+            <div class="particles" id="particles-js"></div>
+            <div class="letter-opener fade-up z-index-10">
+                <div class="envelope">Click to Open</div>
+                <div class="letter hidden">
+                    <h2 class="glowing">To the Future</h2>
+                    <p>May 9th, 2026.</p>
+                    <p>Two years of timelines merging.</p>
+                    <p>I love you. Here's to infinitely more.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-confetti@2.12.0/tsparticles.confetti.bundle.min.js"></script>
+    
+    <script src="js/main.js?v=2"></script>
+</body>
+</html>
